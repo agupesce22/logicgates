@@ -17,3 +17,7 @@ pip install -r requirements.txt
 ```
 
 Each episode folder has its own README with what to run and what to expect.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
