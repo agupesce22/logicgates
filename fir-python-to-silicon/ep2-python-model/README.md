@@ -40,7 +40,13 @@ Change the `taps = ...` line to try each one:
 
 The high pass comes from the low pass: flip the sign of every tap and add 1 to the center tap. A high pass is the signal minus what the low pass keeps.
 
-Note: the low pass vs high pass comparison in the video uses a different test signal, 2 MHz plus a 30 MHz interferer, so the 15 MHz cutoff sits between them.
+## Low pass vs high pass
+
+```bash
+python lowpass_vs_highpass.py
+```
+
+The same loop with the two 15 MHz filters, on a slow 2 MHz sine plus a fast 30 MHz interferer plus noise. The low pass keeps the slow sine, the high pass keeps the fast ripple. It saves `lowpass_vs_highpass.png`.
 
 ## Results (30 MHz low pass)
 
