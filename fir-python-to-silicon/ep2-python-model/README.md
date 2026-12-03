@@ -1,5 +1,7 @@
 # Episode 2: The Python model
 
+▶️ Watch the video: https://youtu.be/ySQndoNEzvw
+
 A FIR filter written with plain loops, no scipy or numpy, in full precision floats. Written this way, the code maps line by line to the circuit:
 
 | Code | Hardware |

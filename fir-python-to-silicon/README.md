@@ -4,8 +4,8 @@ A FIR filter built step by step, following the real chip design flow: concept, f
 
 | Episode | Topic | Code |
 |---|---|---|
-| 1 | What a FIR filter is and how its equation becomes a circuit | [ep1-concept](ep1-concept/) |
-| 2 | The Python model: a FIR written with plain loops, in full precision | [ep2-python-model](ep2-python-model/) |
+| 1 | What a FIR filter is and how its equation becomes a circuit | [ep1-concept](ep1-concept/) · [video](https://youtu.be/xSSfAarJxts) |
+| 2 | The Python model: a FIR written with plain loops, in full precision | [ep2-python-model](ep2-python-model/) · [video](https://youtu.be/ySQndoNEzvw) |
 | 3 | Fixed point: the same filter in S(8,7), compared against the float model | [ep3-fixed-point](ep3-fixed-point/) |
 | 4 | How many bits do we need? | coming soon |
 | 5 | Architecture | coming soon |

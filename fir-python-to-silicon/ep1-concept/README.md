@@ -1,5 +1,7 @@
 # Episode 1: What is a FIR filter?
 
+▶️ Watch the video: https://youtu.be/xSSfAarJxts
+
 No code in this episode, only the ideas the rest of the series builds on.
 
 - **Intuition:** a moving average. Take the last N samples, add them, divide by N, slide one sample, repeat.
