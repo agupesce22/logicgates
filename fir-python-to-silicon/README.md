@@ -8,7 +8,7 @@ A FIR filter built step by step, following the real chip design flow: concept, f
 | 2 | The Python model: a FIR written with plain loops, in full precision | [ep2-python-model](ep2-python-model/) · [video](https://youtu.be/ySQndoNEzvw) |
 | 3 | Fixed point: the same filter in S(8,7), compared against the float model | [ep3-fixed-point](ep3-fixed-point/) |
 | 4 | How many bits do the taps need? A sweep from 2 to 14 bits | [ep4-how-many-bits](ep4-how-many-bits/) |
-| 5 | Architecture | coming soon |
+| 5 | Architecture: bit widths, accumulator size and the folded symmetric form | [ep5-architecture](ep5-architecture/) |
 | 6 | RTL in SystemVerilog | coming soon |
 | 7 | Verification: RTL vs model, bit-exact | coming soon |
 
